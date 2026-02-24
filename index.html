@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio TKJ Modern</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  transition: 0.4s;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  animation: fadeDown 1s ease;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+header p {
+  opacity: 0.8;
+}
+
+nav {
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00e5ff;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 15px;
+  transition: 0.4s;
+  animation: fadeUp 1s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.2);
+}
+
+button {
+  background: #00e5ff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Dark Mode Auto */
+@media (prefers-color-scheme: light) {
+  body {
+    background: #f4f6f9;
+    color: #333;
+  }
+  .card {
+    background: white;
+  }
+  nav a {
+    color: #333;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚀 Portfolio TKJ</h1>
+  <p>Nama Kamu | Teknik Komputer & Jaringan</p>
+</header>
+
+<nav>
+  <a href="#about">Tentang</a>
+  <a href="#project">Project</a>
+  <a href="#contact">Kontak</a>
+</nav>
+
+<section id="about">
+  <h2>Tentang Saya</h2>
+  <div class="card">
+    <p>Saya siswa TKJ yang fokus pada jaringan komputer, konfigurasi Mikrotik, dan pembuatan web modern.</p>
+  </div>
+</section>
+
+<section id="project">
+  <h2>Project Unggulan</h2>
+
+  <div class="card">
+    <h3>🌐 Instalasi LAN</h3>
+    <p>Membangun jaringan topologi star untuk lab komputer.</p>
+  </div>
+
+  <div class="card">
+    <h3>⚙️ Konfigurasi Mikrotik</h3>
+    <p>Setting DHCP, Firewall, NAT, dan Bandwidth Management.</p>
+  </div>
+
+  <div class="card">
+    <h3>💻 Web Server</h3>
+    <p>Menggunakan Apache & XAMPP untuk hosting lokal.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Kontak</h2>
+  <div class="card">
+    <p>Email: emailkamu@gmail.com</p>
+    <button onclick="alert('Terima kasih sudah mengunjungi portfolio saya!')">
+      Hubungi Saya
+    </button>
+  </div>
+</section>
+
+<footer>
+  © 2026 Portfolio TKJ | Dibuat dengan HTML & CSS
+</footer>
+
+</body>
+</html>
